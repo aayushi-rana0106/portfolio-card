@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Personal portfolio card of Aayushi Rana — Frontend Enthusiast, Designer, and BCA student at CMPICA, CHARUSAT University.">
+  <title>Aayushi Rana — Personal Portfolio Card</title>
+
+  <!-- Google Fonts: Poppins (headings) & Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Ambient decorative background -->
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <main class="page-wrapper">
+    <article class="portfolio-card" aria-label="Aayushi Rana Portfolio Card">
+      <!-- Theme Toggle in top-right corner of the card -->
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false"
+        title="Toggle dark or light theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2"></path>
+          <path d="M12 20v2"></path>
+          <path d="m4.93 4.93 1.41 1.41"></path>
+          <path d="m17.66 17.66 1.41 1.41"></path>
+          <path d="M2 12h2"></path>
+          <path d="M20 12h2"></path>
+          <path d="m6.34 17.66-1.41 1.41"></path>
+          <path d="m19.07 4.93-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+      </button>
+
+      <!-- Fixed Card Header -->
+      <header class="card-header">
+        <div class="avatar-frame">
+          <div class="avatar-fallback" aria-hidden="true">AR</div>
+          <img id="profile-photo" class="avatar-img" src="aayushi.jpg" alt="Profile photo of Aayushi Rana" width="112"
+            height="112">
+        </div>
+
+        <div class="header-details">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to collaborations &amp; hackathons</span>
+          </div>
+          <h1 class="profile-name">Aayushi Rana</h1>
+          <p class="profile-tagline">Frontend Enthusiast • Designer • Lifelong Learner</p>
+        </div>
+      </header>
+
+      <!-- Tabbed Navigation -->
+      <nav class="tabs-nav" aria-label="Portfolio sections">
+        <div class="tablist" role="tablist" aria-label="Portfolio sections">
+          <button type="button" id="tab-about" class="tab-btn is-active" role="tab" aria-selected="true"
+            aria-controls="panel-about" tabindex="0">
+            <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span>About</span>
+          </button>
+
+          <button type="button" id="tab-skills" class="tab-btn" role="tab" aria-selected="false"
+            aria-controls="panel-skills" tabindex="-1">
+            <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            <span>Skills</span>
+          </button>
+
+          <button type="button" id="tab-projects" class="tab-btn" role="tab" aria-selected="false"
+            aria-controls="panel-projects" tabindex="-1">
+            <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+              <path d="M3 9h18"></path>
+              <path d="M9 21V9"></path>
+            </svg>
+            <span>Projects</span>
+          </button>
+
+          <button type="button" id="tab-contact" class="tab-btn" role="tab" aria-selected="false"
+            aria-controls="panel-contact" tabindex="-1">
+            <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>Contact</span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Tab Panels Container -->
+      <div class="card-body">
+        <!-- ABOUT PANEL -->
+        <section id="panel-about" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-about" tabindex="0">
+          <div class="section-intro">
+            <h2 class="section-title">About Me</h2>
+            <p class="bio-text">
+              BCA 2nd-year student at CMPICA, CHARUSAT University, turning ideas into polished real-world digital
+              experiences with clean aesthetics and human-centered design.
+            </p>
+          </div>
+
+          <div class="info-grid">
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div class="info-content">
+                <span class="info-label">Education</span>
+                <p class="info-value">BCA (2025 – Present), CMPICA, CHARUSAT University</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="info-content">
+                <span class="info-label">Location</span>
+                <p class="info-value">Khambhat, Gujarat, India</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <button type="button" class="btn btn-primary" data-switch-tab="tab-projects">
+              <span>Explore Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+            <button type="button" class="btn btn-secondary" data-switch-tab="tab-contact">
+              <span>Get in Touch</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- SKILLS PANEL -->
+        <section id="panel-skills" class="tab-panel" role="tabpanel" aria-labelledby="tab-skills" tabindex="0" hidden>
+          <div class="section-intro">
+            <h2 class="section-title">Skills &amp; Toolkit</h2>
+            <p class="section-subtitle">Core technologies, design tools, foundations, and areas I am actively exploring.
+            </p>
+          </div>
+
+          <div class="skills-groups">
+            <div class="skill-group">
+              <h3 class="skill-group-title">Web &amp; Frontend</h3>
+              <ul class="skill-list">
+                <li class="skill-chip">HTML5</li>
+                <li class="skill-chip">CSS3</li>
+                <li class="skill-chip">Responsive UI</li>
+                <li class="skill-chip">Frontend Web Development</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">Programming</h3>
+              <ul class="skill-list">
+                <li class="skill-chip">C</li>
+                <li class="skill-chip">C++</li>
+                <li class="skill-chip">Basic Algorithmic Logic</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">Design</h3>
+              <ul class="skill-list">
+                <li class="skill-chip">Canva</li>
+                <li class="skill-chip">UI/UX</li>
+                <li class="skill-chip">Visual Presentations</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">Database</h3>
+              <ul class="skill-list">
+                <li class="skill-chip">SQL</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">Fundamentals</h3>
+              <ul class="skill-list">
+                <li class="skill-chip">Data Structures &amp; Algorithms (basic)</li>
+                <li class="skill-chip">Operating Systems</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">Soft skills</h3>
+              <ul class="skill-list">
+                <li class="skill-chip">Presentation</li>
+                <li class="skill-chip">Communication</li>
+                <li class="skill-chip">Team Collaboration</li>
+                <li class="skill-chip">Problem Solving</li>
+              </ul>
+            </div>
+
+            <div class="skill-group skill-group--highlight">
+              <h3 class="skill-group-title">Currently exploring</h3>
+              <ul class="skill-list">
+                <li class="skill-chip skill-chip--accent">AI Tools</li>
+                <li class="skill-chip skill-chip--accent">Real-World Project Development</li>
+                <li class="skill-chip skill-chip--accent">Continuous Learning</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROJECTS PANEL -->
+        <section id="panel-projects" class="tab-panel" role="tabpanel" aria-labelledby="tab-projects" tabindex="0"
+          hidden>
+          <div class="section-intro">
+            <h2 class="section-title">Projects &amp; Initiatives</h2>
+            <p class="section-subtitle">Concept work, hackathon contributions, and upcoming builds.</p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1: RailSafe -->
+            <article class="project-card">
+              <div class="project-header">
+                <span class="project-badge">Idea/Concept stage, presented at SSIP 1st Round</span>
+                <h3 class="project-title">RailSafe – Autonomous Railway Track Health Monitoring System</h3>
+                <p class="project-role">
+                  <strong>Role:</strong> Team Member (Idea, Concept Development &amp; Planning)
+                </p>
+              </div>
+
+              <div class="project-body">
+                <p id="desc-railsafe" class="project-summary is-clamped">
+                  IoT and AI-based concept for continuous railway track inspection that detects cracks, misalignment,
+                  and corrosion using sensors, computer vision, vibration analysis, and GPS, with real-time alerts to
+                  maintenance authorities.
+                </p>
+                <button type="button" class="read-more-btn" aria-expanded="false" aria-controls="desc-railsafe">
+                  Read more
+                </button>
+              </div>
+
+              <ul class="project-tags" aria-label="Technologies and topics">
+                <li class="project-tag">IoT</li>
+                <li class="project-tag">AI/ML</li>
+                <li class="project-tag">Computer Vision</li>
+                <li class="project-tag">ESP32</li>
+                <li class="project-tag">Raspberry Pi</li>
+                <li class="project-tag">GPS</li>
+                <li class="project-tag">Web Dashboard</li>
+              </ul>
+
+              <div class="project-footer">
+                <a href="https://aayushi-rana0106.github.io/Aayushi-Portfolio/RailSafe_Concept_Documentation.pdf"
+                  class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                  <span>View Concept PDF</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" x2="21" y1="14" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 2: PixelPeel -->
+            <article class="project-card">
+              <div class="project-header">
+                <span class="project-badge">SIH 2024 Internal Round • PS SIH26032</span>
+                <h3 class="project-title">PixelPeel – Smart India Hackathon (SIH 2024 Internal Round, PS SIH26032)</h3>
+                <p class="project-role">
+                  <strong>Role:</strong> Core Contributor &amp; Presenter
+                </p>
+              </div>
+
+              <div class="project-body">
+                <p id="desc-pixelpeel" class="project-summary is-clamped">
+                  Contributed to concept brainstorming, system architecture, UI presentation design, and team problem
+                  solving.
+                </p>
+                <button type="button" class="read-more-btn" aria-expanded="false" aria-controls="desc-pixelpeel">
+                  Read more
+                </button>
+              </div>
+
+              <ul class="project-tags" aria-label="Skills and deliverables">
+                <li class="project-tag">Ideation</li>
+                <li class="project-tag">Team Collaboration</li>
+                <li class="project-tag">UI Prototyping</li>
+                <li class="project-tag">Pitch Deck</li>
+              </ul>
+            </article>
+
+            <!-- Project 3: Muted Placeholder -->
+            <article class="project-card project-card--muted" aria-label="Upcoming projects">
+              <div class="project-header">
+                <span class="project-badge project-badge--muted">In Progress</span>
+                <h3 class="project-title">More projects in progress</h3>
+              </div>
+              <p class="project-summary">
+                Interactive JavaScript widgets and responsive web apps
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- CONTACT PANEL -->
+        <section id="panel-contact" class="tab-panel" role="tabpanel" aria-labelledby="tab-contact" tabindex="0" hidden>
+          <div class="section-intro">
+            <h2 class="section-title">Connect &amp; Resume</h2>
+            <p class="section-subtitle">Reach out for collaborations, hackathons, or frontend design &amp; development
+              opportunities.</p>
+          </div>
+
+          <div class="contact-layout">
+            <!-- Quick Links & Resume -->
+            <div class="contact-links-column">
+              <div class="contact-action-group">
+                <h3 class="contact-subheading">Direct Links</h3>
+                <div class="contact-buttons">
+                  <a href="mailto:aayushirana0106@gmail.com" class="btn btn-primary">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                    <span>Email Me</span>
+                  </a>
+
+                  <button type="button" id="copy-email-btn" class="btn btn-secondary"
+                    data-email="aayushirana0106@gmail.com">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                    </svg>
+                    <span>Copy email</span>
+                  </button>
+
+                  <a href="https://linkedin.com/in/aayushirana0106" class="btn btn-secondary" target="_blank"
+                    rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                      <rect width="4" height="12" x="2" y="9"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                    <span>LinkedIn</span>
+                  </a>
+                </div>
+                <p class="email-caption">aayushirana0106@gmail.com</p>
+              </div>
+
+              <div class="contact-action-group">
+                <h3 class="contact-subheading">Resume</h3>
+                <div class="contact-buttons">
+                  <a href="https://aayushi-rana0106.github.io/Aayushi-Portfolio/Aayushi_Rana_Resume_Updated.pdf"
+                    class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <span>View Resume</span>
+                  </a>
+
+                  <a href="https://aayushi-rana0106.github.io/Aayushi-Portfolio/Aayushi_Rana_Resume_Updated.pdf"
+                    class="btn btn-secondary" download="Aayushi_Rana_Resume_Updated.pdf" target="_blank"
+                    rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <polyline points="7 10 12 15 17 10"></polyline>
+                      <line x1="12" x2="12" y1="15" y2="3"></line>
+                    </svg>
+                    <span>Download Resume</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form id="contact-form" class="contact-form" novalidate>
+              <h3 class="contact-subheading">Send a Quick Message</h3>
+
+              <div class="form-field">
+                <label for="contact-name" class="form-label">Name</label>
+                <input type="text" id="contact-name" name="name" class="form-input" placeholder="Your name"
+                  autocomplete="name" aria-describedby="error-name" required>
+                <p id="error-name" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email" class="form-label">Email</label>
+                <input type="email" id="contact-email" name="email" class="form-input" placeholder="you@example.com"
+                  autocomplete="email" aria-describedby="error-email" required>
+                <p id="error-email" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea id="contact-message" name="message" class="form-input form-textarea" rows="3"
+                  placeholder="Share an idea, collaboration, or question..." aria-describedby="error-message"
+                  required></textarea>
+                <p id="error-message" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit">
+                <span>Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" x2="11" y1="2" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+
+              <div id="form-success" class="form-success" role="status" aria-live="polite" hidden>
+                <svg class="success-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <p id="form-success-text"></p>
+              </div>
+            </form>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <!-- Toast notification for Copy Email -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden>
+    <svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+    <span id="toast-message">Copied!</span>
+  </div>
+</body>
+
+</html>
